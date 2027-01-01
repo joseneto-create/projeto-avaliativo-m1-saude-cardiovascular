@@ -1,0 +1,35 @@
+2027-01-01 09:30:10 - INFO - pipeline_limpeza - === Início da pipeline de limpeza ===
+2027-01-01 09:30:10 - INFO - pipeline_limpeza - Entrada: /home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/brutos/heart_disease_health_indicators_BRFSS2015.csv
+2027-01-01 09:30:10 - INFO - pipeline_limpeza - Lendo arquivo bruto: /home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/brutos/heart_disease_health_indicators_BRFSS2015.csv
+2027-01-01 09:30:10 - INFO - pipeline_limpeza - Leitura concluída: 254880 linhas x 23 colunas
+2027-01-01 09:30:10 - INFO - pipeline_limpeza - Inspeção: 254880 linhas x 23 colunas; colunas=['id_registro_didatico', 'HeartDiseaseorAttack', 'HighBP', 'HighChol', 'CholCheck', 'BMI', 'Smoker', 'Stroke', 'Diabetes', 'PhysActivity', 'Fruits', 'Veggies', 'HvyAlcoholConsump', 'AnyHealthcare', 'NoDocbcCost', 'GenHlth', 'MentHlth', 'PhysHlth', 'DiffWalk', 'Sex', 'Age', 'Education', 'Income']
+2027-01-01 09:30:10 - INFO - pipeline_limpeza - Ausentes por coluna: {'BMI': 5025, 'MentHlth': 804, 'PhysHlth': 2209}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Duplicados: {'linhas_totalmente_duplicadas': 1200, 'ids_duplicados': 1200, 'ids_unicos': 253680, 'conteudo_duplicado_ignorando_id': 24006}
+2027-01-01 09:30:11 - WARNING - pipeline_limpeza - Códigos fora do domínio: {'HighBP': {'quantidade': 652, 'valores': [9.0]}, 'Age': {'quantidade': 402, 'valores': [99.0]}, 'BMI': {'quantidade': 706, 'valores': [-5.0, 120.0, 121.0, 122.0, 123.0, 124.0, 125.0, 126.0, 127.0, 128.0, 129.0, 130.0, 131.0, 132.0, 133.0, 134.0, 135.0, 136.0, 137.0, 138.0, 139.0, 140.0, 141.0, 142.0, 143.0, 144.0, 145.0, 146.0, 147.0, 148.0, 149.0, 150.0, 151.0, 152.0, 153.0, 154.0, 155.0, 156.0, 157.0, 158.0, 159.0, 160.0]}}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Extremos de BMI: {'bmi_min': -5.0, 'bmi_max': 160.0, 'bmi_mediana': 27.0, 'bmi_p95': 40.0, 'bmi_p99': 51.0, 'bmi_maior_que_60_ate_98': 792}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Duplicatas exatas removidas: 1200 (254880 -> 253680 linhas)
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Códigos inválidos convertidos para ausente: {'HighBP': 650, 'Age': 400, 'BMI': 700}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Divisão 80/20 com semente 42 e estratificação por HeartDiseaseorAttack: treino=202944, teste=50736
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Proporção do alvo em treino: {0: 0.9058163828445286, 1: 0.09418361715547147}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Proporção do alvo em teste: {0: 0.9058065279091769, 1: 0.09419347209082309}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Parâmetros de imputação aprendidos no treino: {'BMI': 27.0, 'MentHlth': 0.0, 'PhysHlth': 0.0, 'HighBP': 0.0, 'Age': 9.0}
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em BMI: 4531 valores preenchidos com 27.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em MentHlth: 638 valores preenchidos com 0.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em PhysHlth: 1742 valores preenchidos com 0.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em HighBP: 529 valores preenchidos com 0.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em Age: 327 valores preenchidos com 9.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em BMI: 1169 valores preenchidos com 27.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em MentHlth: 162 valores preenchidos com 0.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em PhysHlth: 458 valores preenchidos com 0.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em HighBP: 121 valores preenchidos com 0.0
+2027-01-01 09:30:11 - INFO - pipeline_limpeza - Imputação em Age: 73 valores preenchidos com 9.0
+2027-01-01 09:30:12 - INFO - pipeline_limpeza - Coluna derivada criada: soma_dias_saude_ruim (0 a 60, soma de dias relatados, não dias únicos)
+2027-01-01 09:30:12 - INFO - pipeline_limpeza - Coluna derivada criada: soma_dias_saude_ruim (0 a 60, soma de dias relatados, não dias únicos)
+2027-01-01 09:30:12 - INFO - pipeline_limpeza - Verificação final de treino: 0 ausentes, 202944 linhas
+2027-01-01 09:30:12 - INFO - pipeline_limpeza - Verificação final de teste: 0 ausentes, 50736 linhas
+2027-01-01 09:30:12 - INFO - pipeline_limpeza - Exportado: /home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/processados/treino_limpo.csv (202944 linhas x 24 colunas)
+2027-01-01 09:30:13 - INFO - pipeline_limpeza - Exportado: /home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/processados/teste_limpo.csv (50736 linhas x 24 colunas)
+2027-01-01 09:30:13 - INFO - pipeline_limpeza - Conferência de /home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/processados/treino_limpo.csv: 202944 linhas x 24 colunas
+2027-01-01 09:30:13 - INFO - pipeline_limpeza - Conferência de /home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/processados/teste_limpo.csv: 50736 linhas x 24 colunas
+2027-01-01 09:30:13 - INFO - pipeline_limpeza - === Fim da pipeline de limpeza ===
+2027-01-01 09:30:13 - INFO - pipeline_limpeza - Resumo: {'linhas_brutas': 254880, 'linhas_sem_duplicatas': 253680, 'duplicatas_removidas': 1200, 'linhas_treino': 202944, 'linhas_teste': 50736, 'parametros_imputacao': {'BMI': 27.0, 'MentHlth': 0.0, 'PhysHlth': 0.0, 'HighBP': 0.0, 'Age': 9.0}, 'relatorio_validacao': {'ausentes': {'BMI': 5025, 'MentHlth': 804, 'PhysHlth': 2209}, 'duplicados': {'linhas_totalmente_duplicadas': 1200, 'ids_duplicados': 1200, 'ids_unicos': 253680, 'conteudo_duplicado_ignorando_id': 24006}, 'codigos_invalidos': {'HighBP': {'quantidade': 652, 'valores': [9.0]}, 'Age': {'quantidade': 402, 'valores': [99.0]}, 'BMI': {'quantidade': 706, 'valores': [-5.0, 120.0, 121.0, 122.0, 123.0, 124.0, 125.0, 126.0, 127.0, 128.0, 129.0, 130.0, 131.0, 132.0, 133.0, 134.0, 135.0, 136.0, 137.0, 138.0, 139.0, 140.0, 141.0, 142.0, 143.0, 144.0, 145.0, 146.0, 147.0, 148.0, 149.0, 150.0, 151.0, 152.0, 153.0, 154.0, 155.0, 156.0, 157.0, 158.0, 159.0, 160.0]}}, 'extremos': {'bmi_min': -5.0, 'bmi_max': 160.0, 'bmi_mediana': 27.0, 'bmi_p95': 40.0, 'bmi_p99': 51.0, 'bmi_maior_que_60_ate_98': 792}, 'alvo': {'contagem': {'0': 230861, '1': 24019}, 'proporcao': {'0': 0.9058, '1': 0.0942}}}, 'treino': '/home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/processados/treino_limpo.csv', 'teste': '/home/hatch/workspace/projeto-avaliativo-m1-saude-cardiovascular/dados/processados/teste_limpo.csv'}
